@@ -27,6 +27,7 @@ public class CreateOrganisationTest {
     	 String username = file.getDataFromPropertiesFile("username");  
     	 String password = file.getDataFromPropertiesFile("password");
     	 String orgName = excel.getDataFromExcel("org", 1, 2)+web.getRandomNumber(20000);
+    	 System.out.println(orgName);
     	 WebDriver driver = null;
     	 if(browser.equals("chrome")) {
     		 driver = new ChromeDriver();
